@@ -56,6 +56,10 @@ left for the judge. Skip items that need the running app or volume — list them
 judge rather than guessing.
 
 Always, whatever the diff:
+- The PR carries the "Test evidence" table of the testing skill; a missing table, a missing
+  "not verified" row, or a claim you cannot trace to a test, a command output or a screenshot is a
+  problem, not something left for the judge. New tests were seen red; no skip, retry or raised
+  timeout was added to get green.
 - Every new endpoint authorizes, with the exact roles from the plan; lists mirror details.
 - New params go through the project's shape guards; new text fields are cleaned and length-limited
   before any side effect.
