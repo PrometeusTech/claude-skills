@@ -21,6 +21,7 @@ pe disc local, și pentru aplicațiile lor mobile în React Native / Expo. Repo-
 | `idempotency-retries` | subiect | create cu `Idempotency-Key`, retry-uri, cereri concurente, indecși unici, timeout-uri pe clienți HTTP externi |
 | `web-security` | subiect | XSS, params permise, redirect-uri, SSRF, CORS/CSRF, secrete și date personale în loguri / analytics, endpoint-uri publice, erori silențioase, ciclul de viață al datelor personale |
 | `frontend-quality` | subiect | accesibilitate (axe, tastatură), traduceri complete, date proaspete după modificări, deep link / refresh / back, stări, CSP, cost per pagină |
+| `ui-verification` | subiect | testare E2E și vizuală cu dovezi: date de test ca în producție și mai rele (poze înalte / mici / lipsă, titluri lungi, liste goale), lățimi de laptop și telefon, capturi deschise și descrise, aserțiuni pe ce vede omul, test care pică înainte de fix, tabel de dovezi în PR cu ce nu s-a verificat |
 | `deploy-safety` | subiect | migrații, expand / contract, compatibilitate API ↔ frontend vechi, variabile de mediu, job-uri și scheduler-e, dependențe, rollback |
 | `domain-integrity` | subiect | state machines, sume și rotunjiri, date / ore / fus orar, rezervări și suprapuneri, contoare și invarianți, soft delete, audit trail |
 | `notifications-integrations` | subiect | e-mail / push / WhatsApp: după commit, o singură dată, destinatarii corecți, traduceri, volum; webhook-uri primite (semnătură, replay, ordine); clienți de provideri |
