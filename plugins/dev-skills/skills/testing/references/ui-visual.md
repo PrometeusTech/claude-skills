@@ -1,9 +1,7 @@
----
-name: ui-verification
-description: Rules and review checklist for proving that a user-facing change actually works and looks right — end-to-end and visual testing with evidence, not surface checks. Covers realistic and hostile fixture data (tall, tiny and missing images, long titles, empty and crowded lists, absent optional fields), the viewport matrix (laptop and phone), screenshots that you open and look at, assertions on what the user sees (geometry, order, "the item I clicked is the item that opened"), reproducing a reported bug with a failing test first, mocked versus real-backend runs, and an evidence table in the PR that separates verified from not verified. Use it whenever you add, change, redesign, fix or review a page, a card, a list, a gallery, a modal, a form or a flow in a web frontend, whenever you write or run Playwright / end-to-end tests, and whenever you are about to say that a UI change is "done", "tested" or "verified" — even when the task only says "fix the layout" or "test the rentals area".
----
+Read this when the change touches anything a user sees or clicks, or when you write or run
+end-to-end / visual tests.
 
-# UI verification with evidence
+# UI and visual verification
 
 A green test run says the rules hold on the data the tests used. It does not say the page looks
 right with the photos, names and gaps that production has. The typical failure: every flow test
@@ -11,7 +9,7 @@ passes, "no horizontal scroll" passes, and the first real catalog shows cards of
 heights because one photo was taken with a phone, one is 120 px wide and one is missing. Nobody
 lied; nobody looked.
 
-This skill is the standard for "tested" on anything a user sees. Two ideas run through it:
+This reference is the standard for "tested" on anything a user sees. Two ideas run through it:
 **test with the data production will have, not the data that makes the layout easy**, and **a
 claim without evidence is reported as "not verified"**.
 
@@ -107,12 +105,13 @@ field the backend does not send verifies a fiction. What only a device or produc
 (real photos, a real phone's keyboard and safe area, the CDN) is listed as **left for a person**,
 with the exact steps, not reported as verified.
 
-## 6. The evidence table
+## 6. The UI rows of the evidence table
 
-Every PR that changes what a user sees carries this, filled in honestly:
+The evidence table of the testing skill (SKILL.md §9) gets these rows for every change a user
+sees, filled in honestly:
 
 ```markdown
-### UI verification
+### Test evidence
 | What | How | Result |
 |---|---|---|
 | Catalog, mixed image shapes, 1366/1440/390 | e2e/rentals-catalog.spec.js + screenshots opened | equal card heights; no overflow |

@@ -95,7 +95,7 @@ lens.
 | create endpoints, idempotency keys, retries, concurrent writes, unique constraints, external HTTP clients | idempotency-retries |
 | params lists, redirects, fetching URLs, cookies/CORS/CSP config, logging, analytics events, error handling, public endpoints | web-security |
 | pages, forms, modals, routes, translations, data-fetching hooks, third-party scripts | frontend-quality |
-| anything a user sees or clicks; end-to-end or visual tests; a PR that claims a UI change is tested | ui-verification |
+| any tests added or changed; any claim that something is tested or verified; anything a user sees or clicks | testing (and its reference for the layer) |
 | migrations, env vars, jobs/schedulers, dependencies/lockfiles, breaking contract changes, deploy order | deploy-safety |
 | statuses/transitions, amounts/totals, dates/ranges/schedules, bookings/stock, counters, soft delete, admin actions on others' data | domain-integrity |
 | mailers, notifications, message templates, recipient lists, webhook endpoints/handlers, provider clients | notifications-integrations |

@@ -27,8 +27,9 @@ it is proven by tests and by the project's own checks, and it says honestly what
    - params, redirects, fetching URLs, cookies/CORS, logging, analytics events, error handling,
      public endpoints → **web-security**
    - pages, forms, modals, routes, translations, data fetching → **frontend-quality**
-   - anything a user sees or clicks (a page, card, list, gallery, modal, flow), and any end-to-end
-     test you write or run → **ui-verification**
+   - **always: testing** — how to choose the level, design tests that can fail, and report
+     evidence; with its reference for the layer you touch (backend, frontend unit, end-to-end,
+     UI / visual, mobile)
    - migrations, env vars, jobs, dependencies, breaking API changes, deploy order →
      **deploy-safety**
    - statuses, amounts, dates and ranges, bookings/stock, counters, soft delete, audit trail →
@@ -74,9 +75,9 @@ failure, the file name actually served, the second request's outcome.
   While iterating, use the project's diff-scoped gate when it has one (same checks, scoped to
   the change); the full gate runs once, on the final state (pre-pr-check, §5).
 - If a step cannot run in your environment, say which and why; do not report it as passing.
-- A change a user can see is verified per **ui-verification**: hostile fixtures, the viewport
-  matrix, screenshots you opened, a failing test first for each reported bug, and the "UI
-  verification" evidence table in the PR (with its "not verified" rows).
+- Verification follows the **testing** skill: every test seen red, a break-the-code check on
+  the key rules, production-shaped data, and — for anything a user sees — the viewport matrix and
+  screenshots you opened. The PR carries its "Test evidence" table, with the "not verified" rows.
 - For performance-relevant changes, measure on realistic volume and put the numbers in the PR.
 - For UI, run the app and try the flow for each affected role at a laptop width and on mobile.
 - For a mobile app, run what works without a device: unit / component tests, type check, lint,
